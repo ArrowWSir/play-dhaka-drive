@@ -1,0 +1,2496 @@
+[
+ {
+  "id": "bhoot-fm",
+  "name": "Bhoot FM",
+  "credit": "Recordings of Bhoot FM, archive.org",
+  "songs": [
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2010-09-24/format=VBR+MP3&ignore=x.mp3",
+    "title": "24 September 2010",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2010-09-17/format=VBR+MP3&ignore=x.mp3",
+    "title": "17 September 2010",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2010-08-27/format=VBR+MP3&ignore=x.mp3",
+    "title": "27 August 2010",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2010-09-03/format=VBR+MP3&ignore=x.mp3",
+    "title": "03 September 2010",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2010-08-20/format=VBR+MP3&ignore=x.mp3",
+    "title": "20 August 2010",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2010-09-10/format=VBR+MP3&ignore=x.mp3",
+    "title": "10 September 2010",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2010-08-13/format=VBR+MP3&ignore=x.mp3",
+    "title": "13 August 2010",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2010-10-08/format=VBR+MP3&ignore=x.mp3",
+    "title": "08 October 2010",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2010-12-24/format=VBR+MP3&ignore=x.mp3",
+    "title": "24 December 2010",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2010-12-17/format=VBR+MP3&ignore=x.mp3",
+    "title": "17 December 2010",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2010-12-10/format=VBR+MP3&ignore=x.mp3",
+    "title": "10 December 2010",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2010-12-03/format=VBR+MP3&ignore=x.mp3",
+    "title": "03 December 2010",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2010-11-26/format=VBR+MP3&ignore=x.mp3",
+    "title": "26 November 2010",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2010-11-19/format=VBR+MP3&ignore=x.mp3",
+    "title": "19 November 2010",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2010-11-12/format=VBR+MP3&ignore=x.mp3",
+    "title": "12 November 2010",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2010-10-01/format=VBR+MP3&ignore=x.mp3",
+    "title": "01 October 2010",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2010-10-15/format=VBR+MP3&ignore=x.mp3",
+    "title": "15 October 2010",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2010-10-22/format=VBR+MP3&ignore=x.mp3",
+    "title": "22 October 2010",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2010-11-05/format=VBR+MP3&ignore=x.mp3",
+    "title": "05 November 2010",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2010-10-29/format=VBR+MP3&ignore=x.mp3",
+    "title": "29 October 2010",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2011-09-30/format=VBR+MP3&ignore=x.mp3",
+    "title": "30 September 2011",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2011-09-16/format=VBR+MP3&ignore=x.mp3",
+    "title": "16 September 2011",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2011-09-09/format=VBR+MP3&ignore=x.mp3",
+    "title": "09 September 2011",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2011-08-31/format=VBR+MP3&ignore=x.mp3",
+    "title": "31 August 2011",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2011-08-26/format=VBR+MP3&ignore=x.mp3",
+    "title": "26 August 2011",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2011-08-19/format=VBR+MP3&ignore=x.mp3",
+    "title": "19 August 2011",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2011-08-12/format=VBR+MP3&ignore=x.mp3",
+    "title": "12 August 2011",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2011-08-05/format=VBR+MP3&ignore=x.mp3",
+    "title": "05 August 2011",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2011-07-29/format=VBR+MP3&ignore=x.mp3",
+    "title": "29 July 2011",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2011-07-22/format=VBR+MP3&ignore=x.mp3",
+    "title": "22 July 2011",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2011-07-15/format=VBR+MP3&ignore=x.mp3",
+    "title": "15 July 2011",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2011-07-08/format=VBR+MP3&ignore=x.mp3",
+    "title": "08 July 2011",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2011-07-01/format=VBR+MP3&ignore=x.mp3",
+    "title": "01 July 2011",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2011-06-24/format=VBR+MP3&ignore=x.mp3",
+    "title": "24 June 2011",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2011-06-17/format=VBR+MP3&ignore=x.mp3",
+    "title": "17 June 2011",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2011-06-10/format=VBR+MP3&ignore=x.mp3",
+    "title": "10 June 2011",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2011-06-03/format=VBR+MP3&ignore=x.mp3",
+    "title": "03 June 2011",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2011-05-27/format=VBR+MP3&ignore=x.mp3",
+    "title": "27 May 2011",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2011-05-20/format=VBR+MP3&ignore=x.mp3",
+    "title": "20 May 2011",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2011-05-13/format=VBR+MP3&ignore=x.mp3",
+    "title": "13 May 2011",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2011-05-06/format=VBR+MP3&ignore=x.mp3",
+    "title": "06 May 2011",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2011-04-29/format=VBR+MP3&ignore=x.mp3",
+    "title": "29 April 2011",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2011-04-22/format=VBR+MP3&ignore=x.mp3",
+    "title": "22 April 2011",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2011-04-15/format=VBR+MP3&ignore=x.mp3",
+    "title": "15 April 2011",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2011-04-08/format=VBR+MP3&ignore=x.mp3",
+    "title": "08 April 2011",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2011-04-01/format=VBR+MP3&ignore=x.mp3",
+    "title": "01 April 2011",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2011-03-25/format=VBR+MP3&ignore=x.mp3",
+    "title": "25 March 2011",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2011-03-18/format=VBR+MP3&ignore=x.mp3",
+    "title": "18 March 2011",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2011-03-11/format=VBR+MP3&ignore=x.mp3",
+    "title": "11 March 2011",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2011-03-04/format=VBR+MP3&ignore=x.mp3",
+    "title": "04 March 2011",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2011-02-25/format=VBR+MP3&ignore=x.mp3",
+    "title": "25 February 2011",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2011-02-18/format=VBR+MP3&ignore=x.mp3",
+    "title": "18 February 2011",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2011-02-11/format=VBR+MP3&ignore=x.mp3",
+    "title": "11 February 2011",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2011-02-07/format=VBR+MP3&ignore=x.mp3",
+    "title": "07 February 2011",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2011-02-04/format=VBR+MP3&ignore=x.mp3",
+    "title": "04 February 2011",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2011-01-28/format=VBR+MP3&ignore=x.mp3",
+    "title": "28 January 2011",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2011-01-21/format=VBR+MP3&ignore=x.mp3",
+    "title": "21 January 2011",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2011-01-14/format=VBR+MP3&ignore=x.mp3",
+    "title": "14 January 2011",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2011-10-07/format=VBR+MP3&ignore=x.mp3",
+    "title": "07 October 2011",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2011-12-30/format=VBR+MP3&ignore=x.mp3",
+    "title": "30 December 2011",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2011-12-23/format=VBR+MP3&ignore=x.mp3",
+    "title": "23 December 2011",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2011-12-16/format=VBR+MP3&ignore=x.mp3",
+    "title": "16 December 2011",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2011-12-09/format=VBR+MP3&ignore=x.mp3",
+    "title": "09 December 2011",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2011-12-02/format=VBR+MP3&ignore=x.mp3",
+    "title": "02 December 2011",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2011-11-25/format=VBR+MP3&ignore=x.mp3",
+    "title": "25 November 2011",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2011-11-18/format=VBR+MP3&ignore=x.mp3",
+    "title": "18 November 2011",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2011-11-11/format=VBR+MP3&ignore=x.mp3",
+    "title": "11 November 2011",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2011-11-04/format=VBR+MP3&ignore=x.mp3",
+    "title": "04 November 2011",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2011-10-28/format=VBR+MP3&ignore=x.mp3",
+    "title": "28 October 2011",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2011-10-21/format=VBR+MP3&ignore=x.mp3",
+    "title": "21 October 2011",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2011-10-14/format=VBR+MP3&ignore=x.mp3",
+    "title": "14 October 2011",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2011-10-07-pt3/format=VBR+MP3&ignore=x.mp3",
+    "title": "07 October 2011",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2011-10-07-pt2/format=VBR+MP3&ignore=x.mp3",
+    "title": "07 October 2011",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2011-10-07-pt1/format=VBR+MP3&ignore=x.mp3",
+    "title": "07 October 2011",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2012-09-28/format=VBR+MP3&ignore=x.mp3",
+    "title": "28 September 2012",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2012-09-21/format=VBR+MP3&ignore=x.mp3",
+    "title": "21 September 2012",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2012-09-14/format=VBR+MP3&ignore=x.mp3",
+    "title": "14 September 2012",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2012-09-07/format=VBR+MP3&ignore=x.mp3",
+    "title": "07 September 2012",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2012-08-31/format=VBR+MP3&ignore=x.mp3",
+    "title": "31 August 2012",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2012-08-24/format=VBR+MP3&ignore=x.mp3",
+    "title": "24 August 2012",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2012-08-17/format=VBR+MP3&ignore=x.mp3",
+    "title": "17 August 2012",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2012-08-10/format=VBR+MP3&ignore=x.mp3",
+    "title": "10 August 2012",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2012-08-03/format=VBR+MP3&ignore=x.mp3",
+    "title": "03 August 2012",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2012-07-27/format=VBR+MP3&ignore=x.mp3",
+    "title": "27 July 2012",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2012-07-20/format=VBR+MP3&ignore=x.mp3",
+    "title": "20 July 2012",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2012-07-13/format=VBR+MP3&ignore=x.mp3",
+    "title": "13 July 2012",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2012-07-06/format=VBR+MP3&ignore=x.mp3",
+    "title": "06 July 2012",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2012-06-29/format=VBR+MP3&ignore=x.mp3",
+    "title": "29 June 2012",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2012-06-22/format=VBR+MP3&ignore=x.mp3",
+    "title": "22 June 2012",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2012-06-15/format=VBR+MP3&ignore=x.mp3",
+    "title": "15 June 2012",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2012-06-08/format=VBR+MP3&ignore=x.mp3",
+    "title": "08 June 2012",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2012-06-01/format=VBR+MP3&ignore=x.mp3",
+    "title": "01 June 2012",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2012-05-25/format=VBR+MP3&ignore=x.mp3",
+    "title": "25 May 2012",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2012-05-18/format=VBR+MP3&ignore=x.mp3",
+    "title": "18 May 2012",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2012-05-11/format=VBR+MP3&ignore=x.mp3",
+    "title": "11 May 2012",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2012-05-04/format=VBR+MP3&ignore=x.mp3",
+    "title": "04 May 2012",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2012-04-27/format=VBR+MP3&ignore=x.mp3",
+    "title": "27 April 2012",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2012-04-20/format=VBR+MP3&ignore=x.mp3",
+    "title": "20 April 2012",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2012-04-13/format=VBR+MP3&ignore=x.mp3",
+    "title": "13 April 2012",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2012-04-06/format=VBR+MP3&ignore=x.mp3",
+    "title": "06 April 2012",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2012-03-30/format=VBR+MP3&ignore=x.mp3",
+    "title": "30 March 2012",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2012-03-23/format=VBR+MP3&ignore=x.mp3",
+    "title": "23 March 2012",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2012-03-16/format=VBR+MP3&ignore=x.mp3",
+    "title": "16 March 2012",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2012-03-09/format=VBR+MP3&ignore=x.mp3",
+    "title": "09 March 2012",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2012-03-02/format=VBR+MP3&ignore=x.mp3",
+    "title": "02 March 2012",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2012-02-24/format=VBR+MP3&ignore=x.mp3",
+    "title": "24 February 2012",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2012-02-17/format=VBR+MP3&ignore=x.mp3",
+    "title": "17 February 2012",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2012-02-10/format=VBR+MP3&ignore=x.mp3",
+    "title": "10 February 2012",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2012-02-03/format=VBR+MP3&ignore=x.mp3",
+    "title": "03 February 2012",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2012-01-27/format=VBR+MP3&ignore=x.mp3",
+    "title": "27 January 2012",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2012-01-20/format=VBR+MP3&ignore=x.mp3",
+    "title": "20 January 2012",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2012-01-13/format=VBR+MP3&ignore=x.mp3",
+    "title": "13 January 2012",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2012-01-06/format=VBR+MP3&ignore=x.mp3",
+    "title": "06 January 2012",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2012-12-28/format=VBR+MP3&ignore=x.mp3",
+    "title": "28 December 2012",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2012-12-21/format=VBR+MP3&ignore=x.mp3",
+    "title": "21 December 2012",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2012-12-14/format=VBR+MP3&ignore=x.mp3",
+    "title": "14 December 2012",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2012-12-07/format=VBR+MP3&ignore=x.mp3",
+    "title": "07 December 2012",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2012-11-30/format=VBR+MP3&ignore=x.mp3",
+    "title": "30 November 2012",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2012-11-23/format=VBR+MP3&ignore=x.mp3",
+    "title": "23 November 2012",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2012-11-16/format=VBR+MP3&ignore=x.mp3",
+    "title": "16 November 2012",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2012-11-09/format=VBR+MP3&ignore=x.mp3",
+    "title": "09 November 2012",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2012-11-02/format=VBR+MP3&ignore=x.mp3",
+    "title": "02 November 2012",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2012-10-26/format=VBR+MP3&ignore=x.mp3",
+    "title": "26 October 2012",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2012-10-19/format=VBR+MP3&ignore=x.mp3",
+    "title": "19 October 2012",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2012-10-12/format=VBR+MP3&ignore=x.mp3",
+    "title": "12 October 2012",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2012-10-05/format=VBR+MP3&ignore=x.mp3",
+    "title": "05 October 2012",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2013-09-27/format=VBR+MP3&ignore=x.mp3",
+    "title": "27 September 2013",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2013-09-20/format=VBR+MP3&ignore=x.mp3",
+    "title": "20 September 2013",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2013-09-13/format=VBR+MP3&ignore=x.mp3",
+    "title": "13 September 2013",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2013-09-06/format=VBR+MP3&ignore=x.mp3",
+    "title": "06 September 2013",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2013-08-30/format=VBR+MP3&ignore=x.mp3",
+    "title": "30 August 2013",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2013-08-23/format=VBR+MP3&ignore=x.mp3",
+    "title": "23 August 2013",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2013-08-16/format=VBR+MP3&ignore=x.mp3",
+    "title": "16 August 2013",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2013-08-02/format=VBR+MP3&ignore=x.mp3",
+    "title": "02 August 2013",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2013-07-26/format=VBR+MP3&ignore=x.mp3",
+    "title": "26 July 2013",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2013-07-19/format=VBR+MP3&ignore=x.mp3",
+    "title": "19 July 2013",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2013-07-12/format=VBR+MP3&ignore=x.mp3",
+    "title": "12 July 2013",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2013-07-05/format=VBR+MP3&ignore=x.mp3",
+    "title": "05 July 2013",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2013-06-28/format=VBR+MP3&ignore=x.mp3",
+    "title": "28 June 2013",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2013-06-21/format=VBR+MP3&ignore=x.mp3",
+    "title": "21 June 2013",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2013-06-14/format=VBR+MP3&ignore=x.mp3",
+    "title": "14 June 2013",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2013-06-07/format=VBR+MP3&ignore=x.mp3",
+    "title": "07 June 2013",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2013-05-31/format=VBR+MP3&ignore=x.mp3",
+    "title": "31 May 2013",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2013-05-24/format=VBR+MP3&ignore=x.mp3",
+    "title": "24 May 2013",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2013-05-17/format=VBR+MP3&ignore=x.mp3",
+    "title": "17 May 2013",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2013-05-10/format=VBR+MP3&ignore=x.mp3",
+    "title": "10 May 2013",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2013-05-03/format=VBR+MP3&ignore=x.mp3",
+    "title": "03 May 2013",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2013-04-26/format=VBR+MP3&ignore=x.mp3",
+    "title": "26 April 2013",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2013-04-19/format=VBR+MP3&ignore=x.mp3",
+    "title": "19 April 2013",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2013-04-12/format=VBR+MP3&ignore=x.mp3",
+    "title": "12 April 2013",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2013-04-05/format=VBR+MP3&ignore=x.mp3",
+    "title": "05 April 2013",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2013-03-29/format=VBR+MP3&ignore=x.mp3",
+    "title": "29 March 2013",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2013-03-22/format=VBR+MP3&ignore=x.mp3",
+    "title": "22 March 2013",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2013-03-15/format=VBR+MP3&ignore=x.mp3",
+    "title": "15 March 2013",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2013-03-08/format=VBR+MP3&ignore=x.mp3",
+    "title": "08 March 2013",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2013-03-01/format=VBR+MP3&ignore=x.mp3",
+    "title": "01 March 2013",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2013-02-22/format=VBR+MP3&ignore=x.mp3",
+    "title": "22 February 2013",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2013-02-15/format=VBR+MP3&ignore=x.mp3",
+    "title": "15 February 2013",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2013-02-08/format=VBR+MP3&ignore=x.mp3",
+    "title": "08 February 2013",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2013-02-01/format=VBR+MP3&ignore=x.mp3",
+    "title": "01 February 2013",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2013-01-25/format=VBR+MP3&ignore=x.mp3",
+    "title": "25 January 2013",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2013-01-18/format=VBR+MP3&ignore=x.mp3",
+    "title": "18 January 2013",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2013-01-11/format=VBR+MP3&ignore=x.mp3",
+    "title": "11 January 2013",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2013-01-04/format=VBR+MP3&ignore=x.mp3",
+    "title": "04 January 2013",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2013-12-13/format=VBR+MP3&ignore=x.mp3",
+    "title": "13 December 2013",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2013-12-27/format=VBR+MP3&ignore=x.mp3",
+    "title": "27 December 2013",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2013-12-20/format=VBR+MP3&ignore=x.mp3",
+    "title": "20 December 2013",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2013-12-06/format=VBR+MP3&ignore=x.mp3",
+    "title": "06 December 2013",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2013-11-29/format=VBR+MP3&ignore=x.mp3",
+    "title": "29 November 2013",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2013-11-22/format=VBR+MP3&ignore=x.mp3",
+    "title": "22 November 2013",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2013-11-15/format=VBR+MP3&ignore=x.mp3",
+    "title": "15 November 2013",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2013-11-08/format=VBR+MP3&ignore=x.mp3",
+    "title": "08 November 2013",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2013-11-01/format=VBR+MP3&ignore=x.mp3",
+    "title": "01 November 2013",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2013-10-25/format=VBR+MP3&ignore=x.mp3",
+    "title": "25 October 2013",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2013-10-18/format=VBR+MP3&ignore=x.mp3",
+    "title": "18 October 2013",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2013-10-11/format=VBR+MP3&ignore=x.mp3",
+    "title": "11 October 2013",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2013-10-04/format=VBR+MP3&ignore=x.mp3",
+    "title": "04 October 2013",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2014-09-26/format=VBR+MP3&ignore=x.mp3",
+    "title": "26 September 2014",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2014-09-19/format=VBR+MP3&ignore=x.mp3",
+    "title": "19 September 2014",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2014-09-12/format=VBR+MP3&ignore=x.mp3",
+    "title": "12 September 2014",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2014-09-05/format=VBR+MP3&ignore=x.mp3",
+    "title": "05 September 2014",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2014-08-29/format=VBR+MP3&ignore=x.mp3",
+    "title": "29 August 2014",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2014-08-22/format=VBR+MP3&ignore=x.mp3",
+    "title": "22 August 2014",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2014-08-15/format=VBR+MP3&ignore=x.mp3",
+    "title": "15 August 2014",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2014-08-08/format=VBR+MP3&ignore=x.mp3",
+    "title": "08 August 2014",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2014-08-01/format=VBR+MP3&ignore=x.mp3",
+    "title": "01 August 2014",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2014-07-18/format=VBR+MP3&ignore=x.mp3",
+    "title": "18 July 2014",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2014-07-11/format=VBR+MP3&ignore=x.mp3",
+    "title": "11 July 2014",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2014-07-04/format=VBR+MP3&ignore=x.mp3",
+    "title": "04 July 2014",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2014-06-27/format=VBR+MP3&ignore=x.mp3",
+    "title": "27 June 2014",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2014-06-20/format=VBR+MP3&ignore=x.mp3",
+    "title": "20 June 2014",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2014-06-06/format=VBR+MP3&ignore=x.mp3",
+    "title": "06 June 2014",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2014-05-30/format=VBR+MP3&ignore=x.mp3",
+    "title": "30 May 2014",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2014-05-23/format=VBR+MP3&ignore=x.mp3",
+    "title": "23 May 2014",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2014-05-16/format=VBR+MP3&ignore=x.mp3",
+    "title": "16 May 2014",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2014-05-09/format=VBR+MP3&ignore=x.mp3",
+    "title": "09 May 2014",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2014-05-02/format=VBR+MP3&ignore=x.mp3",
+    "title": "02 May 2014",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2014-04-25/format=VBR+MP3&ignore=x.mp3",
+    "title": "25 April 2014",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2014-04-18/format=VBR+MP3&ignore=x.mp3",
+    "title": "18 April 2014",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2014-04-11/format=VBR+MP3&ignore=x.mp3",
+    "title": "11 April 2014",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2014-04-04/format=VBR+MP3&ignore=x.mp3",
+    "title": "04 April 2014",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2014-03-28/format=VBR+MP3&ignore=x.mp3",
+    "title": "28 March 2014",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2014-03-21/format=VBR+MP3&ignore=x.mp3",
+    "title": "21 March 2014",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2014-03-14/format=VBR+MP3&ignore=x.mp3",
+    "title": "14 March 2014",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2014-03-07/format=VBR+MP3&ignore=x.mp3",
+    "title": "07 March 2014",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2014-02-28/format=VBR+MP3&ignore=x.mp3",
+    "title": "28 February 2014",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2014-02-21/format=VBR+MP3&ignore=x.mp3",
+    "title": "21 February 2014",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2014-02-14/format=VBR+MP3&ignore=x.mp3",
+    "title": "14 February 2014",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2014-02-07/format=VBR+MP3&ignore=x.mp3",
+    "title": "07 February 2014",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2014-01-31/format=VBR+MP3&ignore=x.mp3",
+    "title": "31 January 2014",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2014-01-24/format=VBR+MP3&ignore=x.mp3",
+    "title": "24 January 2014",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2014-01-17/format=VBR+MP3&ignore=x.mp3",
+    "title": "17 January 2014",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2014-01-10/format=VBR+MP3&ignore=x.mp3",
+    "title": "10 January 2014",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2014-01-03/format=VBR+MP3&ignore=x.mp3",
+    "title": "03 January 2014",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2014-12-26/format=VBR+MP3&ignore=x.mp3",
+    "title": "26 December 2014",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2014-12-19/format=VBR+MP3&ignore=x.mp3",
+    "title": "19 December 2014",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2014-12-12/format=VBR+MP3&ignore=x.mp3",
+    "title": "12 December 2014",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2014-12-05/format=VBR+MP3&ignore=x.mp3",
+    "title": "05 December 2014",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2014-11-28/format=VBR+MP3&ignore=x.mp3",
+    "title": "28 November 2014",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2014-11-21/format=VBR+MP3&ignore=x.mp3",
+    "title": "21 November 2014",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2014-11-14/format=VBR+MP3&ignore=x.mp3",
+    "title": "14 November 2014",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2014-11-07/format=VBR+MP3&ignore=x.mp3",
+    "title": "07 November 2014",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2014-10-29/format=VBR+MP3&ignore=x.mp3",
+    "title": "29 October 2014",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2014-10-24/format=VBR+MP3&ignore=x.mp3",
+    "title": "24 October 2014",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2014-10-17/format=VBR+MP3&ignore=x.mp3",
+    "title": "17 October 2014",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2014-10-10/format=VBR+MP3&ignore=x.mp3",
+    "title": "10 October 2014",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2014-10-03/format=VBR+MP3&ignore=x.mp3",
+    "title": "03 October 2014",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2015-08-14/format=VBR+MP3&ignore=x.mp3",
+    "title": "14 August 2015",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2015-08-07/format=VBR+MP3&ignore=x.mp3",
+    "title": "07 August 2015",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2015-07-31/format=VBR+MP3&ignore=x.mp3",
+    "title": "31 July 2015",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2015-09-22/format=VBR+MP3&ignore=x.mp3",
+    "title": "22 September 2015",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2015-09-18/format=VBR+MP3&ignore=x.mp3",
+    "title": "18 September 2015",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2015-09-11/format=VBR+MP3&ignore=x.mp3",
+    "title": "11 September 2015",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2015-09-04/format=VBR+MP3&ignore=x.mp3",
+    "title": "04 September 2015",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2015-08-28/format=VBR+MP3&ignore=x.mp3",
+    "title": "28 August 2015",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2015-08-21/format=VBR+MP3&ignore=x.mp3",
+    "title": "21 August 2015",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2015-07-24/format=VBR+MP3&ignore=x.mp3",
+    "title": "24 July 2015",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2015-07-17/format=VBR+MP3&ignore=x.mp3",
+    "title": "17 July 2015",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2015-07-10/format=VBR+MP3&ignore=x.mp3",
+    "title": "10 July 2015",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2015-07-03/format=VBR+MP3&ignore=x.mp3",
+    "title": "03 July 2015",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2015-06-26/format=VBR+MP3&ignore=x.mp3",
+    "title": "26 June 2015",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2015-06-19/format=VBR+MP3&ignore=x.mp3",
+    "title": "19 June 2015",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2015-06-12/format=VBR+MP3&ignore=x.mp3",
+    "title": "12 June 2015",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2015-06-05/format=VBR+MP3&ignore=x.mp3",
+    "title": "05 June 2015",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2015-05-29/format=VBR+MP3&ignore=x.mp3",
+    "title": "29 May 2015",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2015-05-22/format=VBR+MP3&ignore=x.mp3",
+    "title": "22 May 2015",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2015-05-15/format=VBR+MP3&ignore=x.mp3",
+    "title": "15 May 2015",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2015-05-08/format=VBR+MP3&ignore=x.mp3",
+    "title": "08 May 2015",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2015-05-01/format=VBR+MP3&ignore=x.mp3",
+    "title": "01 May 2015",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2015-04-24/format=VBR+MP3&ignore=x.mp3",
+    "title": "24 April 2015",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2015-04-17/format=VBR+MP3&ignore=x.mp3",
+    "title": "17 April 2015",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2015-04-10/format=VBR+MP3&ignore=x.mp3",
+    "title": "10 April 2015",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2015-04-03/format=VBR+MP3&ignore=x.mp3",
+    "title": "03 April 2015",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2015-03-27/format=VBR+MP3&ignore=x.mp3",
+    "title": "27 March 2015",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2015-03-20/format=VBR+MP3&ignore=x.mp3",
+    "title": "20 March 2015",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2015-03-13/format=VBR+MP3&ignore=x.mp3",
+    "title": "13 March 2015",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2015-02-27/format=VBR+MP3&ignore=x.mp3",
+    "title": "27 February 2015",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2015-03-06/format=VBR+MP3&ignore=x.mp3",
+    "title": "06 March 2015",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2015-02-20/format=VBR+MP3&ignore=x.mp3",
+    "title": "20 February 2015",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2015-02-13/format=VBR+MP3&ignore=x.mp3",
+    "title": "13 February 2015",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2015-02-06/format=VBR+MP3&ignore=x.mp3",
+    "title": "06 February 2015",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2015-01-30/format=VBR+MP3&ignore=x.mp3",
+    "title": "30 January 2015",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2015-01-23/format=VBR+MP3&ignore=x.mp3",
+    "title": "23 January 2015",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2015-01-16/format=VBR+MP3&ignore=x.mp3",
+    "title": "16 January 2015",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2015-01-09/format=VBR+MP3&ignore=x.mp3",
+    "title": "09 January 2015",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2015-01-02/format=VBR+MP3&ignore=x.mp3",
+    "title": "02 January 2015",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2015-11-20/format=VBR+MP3&ignore=x.mp3",
+    "title": "20 November 2015",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2015-12-25/format=VBR+MP3&ignore=x.mp3",
+    "title": "25 December 2015",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2015-12-18/format=VBR+MP3&ignore=x.mp3",
+    "title": "18 December 2015",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2015-12-11/format=VBR+MP3&ignore=x.mp3",
+    "title": "11 December 2015",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2015-12-04/format=VBR+MP3&ignore=x.mp3",
+    "title": "04 December 2015",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2015-11-27/format=VBR+MP3&ignore=x.mp3",
+    "title": "27 November 2015",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2015-11-13/format=VBR+MP3&ignore=x.mp3",
+    "title": "13 November 2015",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2015-11-06/format=VBR+MP3&ignore=x.mp3",
+    "title": "06 November 2015",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2015-10-30/format=VBR+MP3&ignore=x.mp3",
+    "title": "30 October 2015",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2015-10-23/format=VBR+MP3&ignore=x.mp3",
+    "title": "23 October 2015",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2015-10-16/format=VBR+MP3&ignore=x.mp3",
+    "title": "16 October 2015",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2015-10-09/format=VBR+MP3&ignore=x.mp3",
+    "title": "09 October 2015",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2015-10-02/format=VBR+MP3&ignore=x.mp3",
+    "title": "02 October 2015",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2016-09-30/format=VBR+MP3&ignore=x.mp3",
+    "title": "30 September 2016",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2016-09-16/format=VBR+MP3&ignore=x.mp3",
+    "title": "16 September 2016",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2016-09-23/format=VBR+MP3&ignore=x.mp3",
+    "title": "23 September 2016",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2016-09-09/format=VBR+MP3&ignore=x.mp3",
+    "title": "09 September 2016",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2016-09-02/format=VBR+MP3&ignore=x.mp3",
+    "title": "02 September 2016",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2016-08-26/format=VBR+MP3&ignore=x.mp3",
+    "title": "26 August 2016",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2016-08-19/format=VBR+MP3&ignore=x.mp3",
+    "title": "19 August 2016",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2016-08-12/format=VBR+MP3&ignore=x.mp3",
+    "title": "12 August 2016",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2016-08-05/format=VBR+MP3&ignore=x.mp3",
+    "title": "05 August 2016",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2016-07-29/format=VBR+MP3&ignore=x.mp3",
+    "title": "29 July 2016",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2016-07-22/format=VBR+MP3&ignore=x.mp3",
+    "title": "22 July 2016",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2016-07-15/format=VBR+MP3&ignore=x.mp3",
+    "title": "15 July 2016",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2016-07-08/format=VBR+MP3&ignore=x.mp3",
+    "title": "08 July 2016",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2016-07-01/format=VBR+MP3&ignore=x.mp3",
+    "title": "01 July 2016",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2016-06-17/format=VBR+MP3&ignore=x.mp3",
+    "title": "17 June 2016",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2016-06-24/format=VBR+MP3&ignore=x.mp3",
+    "title": "24 June 2016",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2016-06-10/format=VBR+MP3&ignore=x.mp3",
+    "title": "10 June 2016",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2016-06-03/format=VBR+MP3&ignore=x.mp3",
+    "title": "03 June 2016",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2016-05-27/format=VBR+MP3&ignore=x.mp3",
+    "title": "27 May 2016",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2016-05-20/format=VBR+MP3&ignore=x.mp3",
+    "title": "20 May 2016",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2016-05-13/format=VBR+MP3&ignore=x.mp3",
+    "title": "13 May 2016",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2016-05-06/format=VBR+MP3&ignore=x.mp3",
+    "title": "06 May 2016",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2016-04-29/format=VBR+MP3&ignore=x.mp3",
+    "title": "29 April 2016",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2016-04-22/format=VBR+MP3&ignore=x.mp3",
+    "title": "22 April 2016",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2016-04-15/format=VBR+MP3&ignore=x.mp3",
+    "title": "15 April 2016",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2016-04-08/format=VBR+MP3&ignore=x.mp3",
+    "title": "08 April 2016",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2016-04-01/format=VBR+MP3&ignore=x.mp3",
+    "title": "01 April 2016",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2016-03-25/format=VBR+MP3&ignore=x.mp3",
+    "title": "25 March 2016",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2016-03-18/format=VBR+MP3&ignore=x.mp3",
+    "title": "18 March 2016",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2016-03-11/format=VBR+MP3&ignore=x.mp3",
+    "title": "11 March 2016",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2016-03-04/format=VBR+MP3&ignore=x.mp3",
+    "title": "04 March 2016",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2016-02-26/format=VBR+MP3&ignore=x.mp3",
+    "title": "26 February 2016",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2016-02-19/format=VBR+MP3&ignore=x.mp3",
+    "title": "19 February 2016",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2016-02-12/format=VBR+MP3&ignore=x.mp3",
+    "title": "12 February 2016",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2016-02-05/format=VBR+MP3&ignore=x.mp3",
+    "title": "05 February 2016",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2016-01-29/format=VBR+MP3&ignore=x.mp3",
+    "title": "29 January 2016",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2016-01-22/format=VBR+MP3&ignore=x.mp3",
+    "title": "22 January 2016",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2016-01-15/format=VBR+MP3&ignore=x.mp3",
+    "title": "15 January 2016",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2016-01-08/format=VBR+MP3&ignore=x.mp3",
+    "title": "08 January 2016",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2016-01-01/format=VBR+MP3&ignore=x.mp3",
+    "title": "01 January 2016",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2016-12-30/format=VBR+MP3&ignore=x.mp3",
+    "title": "30 December 2016",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2016-12-23/format=VBR+MP3&ignore=x.mp3",
+    "title": "23 December 2016",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2016-12-16/format=VBR+MP3&ignore=x.mp3",
+    "title": "16 December 2016",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2016-12-09/format=VBR+MP3&ignore=x.mp3",
+    "title": "09 December 2016",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2016-12-02/format=VBR+MP3&ignore=x.mp3",
+    "title": "02 December 2016",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2016-11-25/format=VBR+MP3&ignore=x.mp3",
+    "title": "25 November 2016",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2016-11-18/format=VBR+MP3&ignore=x.mp3",
+    "title": "18 November 2016",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2016-11-11/format=VBR+MP3&ignore=x.mp3",
+    "title": "11 November 2016",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2016-11-04/format=VBR+MP3&ignore=x.mp3",
+    "title": "04 November 2016",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2016-10-30/format=VBR+MP3&ignore=x.mp3",
+    "title": "30 October 2016",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2016-10-28/format=VBR+MP3&ignore=x.mp3",
+    "title": "28 October 2016",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2016-10-21/format=VBR+MP3&ignore=x.mp3",
+    "title": "21 October 2016",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2016-10-14/format=VBR+MP3&ignore=x.mp3",
+    "title": "14 October 2016",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2016-10-07/format=VBR+MP3&ignore=x.mp3",
+    "title": "07 October 2016",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2017-09-29/format=VBR+MP3&ignore=x.mp3",
+    "title": "29 September 2017",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2017-09-22/format=VBR+MP3&ignore=x.mp3",
+    "title": "22 September 2017",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2017-09-15/format=VBR+MP3&ignore=x.mp3",
+    "title": "15 September 2017",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2017-09-08/format=VBR+MP3&ignore=x.mp3",
+    "title": "08 September 2017",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2017-09-01/format=VBR+MP3&ignore=x.mp3",
+    "title": "01 September 2017",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2017-08-25/format=VBR+MP3&ignore=x.mp3",
+    "title": "25 August 2017",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2017-08-18/format=VBR+MP3&ignore=x.mp3",
+    "title": "18 August 2017",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2017-08-13/format=VBR+MP3&ignore=x.mp3",
+    "title": "13 August 2017",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2017-08-11/format=VBR+MP3&ignore=x.mp3",
+    "title": "11 August 2017",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2017-08-04/format=VBR+MP3&ignore=x.mp3",
+    "title": "04 August 2017",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2017-07-28/format=VBR+MP3&ignore=x.mp3",
+    "title": "28 July 2017",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2017-07-21/format=VBR+MP3&ignore=x.mp3",
+    "title": "21 July 2017",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2017-07-14/format=VBR+MP3&ignore=x.mp3",
+    "title": "14 July 2017",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2017-07-07/format=VBR+MP3&ignore=x.mp3",
+    "title": "07 July 2017",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2017-06-30/format=VBR+MP3&ignore=x.mp3",
+    "title": "30 June 2017",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2017-06-23/format=VBR+MP3&ignore=x.mp3",
+    "title": "23 June 2017",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2017-06-16/format=VBR+MP3&ignore=x.mp3",
+    "title": "16 June 2017",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2017-06-09/format=VBR+MP3&ignore=x.mp3",
+    "title": "09 June 2017",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2017-06-02/format=VBR+MP3&ignore=x.mp3",
+    "title": "02 June 2017",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2017-05-26/format=VBR+MP3&ignore=x.mp3",
+    "title": "26 May 2017",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2017-05-19/format=VBR+MP3&ignore=x.mp3",
+    "title": "19 May 2017",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2017-05-12/format=VBR+MP3&ignore=x.mp3",
+    "title": "12 May 2017",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2017-05-05/format=VBR+MP3&ignore=x.mp3",
+    "title": "05 May 2017",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2017-04-28/format=VBR+MP3&ignore=x.mp3",
+    "title": "28 April 2017",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2017-04-21/format=VBR+MP3&ignore=x.mp3",
+    "title": "21 April 2017",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2017-04-14/format=VBR+MP3&ignore=x.mp3",
+    "title": "14 April 2017",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2017-04-07/format=VBR+MP3&ignore=x.mp3",
+    "title": "07 April 2017",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2017-03-31/format=VBR+MP3&ignore=x.mp3",
+    "title": "31 March 2017",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2017-03-24/format=VBR+MP3&ignore=x.mp3",
+    "title": "24 March 2017",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2017-03-17/format=VBR+MP3&ignore=x.mp3",
+    "title": "17 March 2017",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2017-03-10/format=VBR+MP3&ignore=x.mp3",
+    "title": "10 March 2017",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2017-03-03/format=VBR+MP3&ignore=x.mp3",
+    "title": "03 March 2017",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2017-02-24/format=VBR+MP3&ignore=x.mp3",
+    "title": "24 February 2017",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2017-02-17/format=VBR+MP3&ignore=x.mp3",
+    "title": "17 February 2017",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2017-02-10/format=VBR+MP3&ignore=x.mp3",
+    "title": "10 February 2017",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2017-02-03/format=VBR+MP3&ignore=x.mp3",
+    "title": "03 February 2017",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2017-01-27/format=VBR+MP3&ignore=x.mp3",
+    "title": "27 January 2017",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2017-01-20/format=VBR+MP3&ignore=x.mp3",
+    "title": "20 January 2017",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2017-01-13/format=VBR+MP3&ignore=x.mp3",
+    "title": "13 January 2017",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2017-01-06/format=VBR+MP3&ignore=x.mp3",
+    "title": "06 January 2017",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2017-12-29/format=VBR+MP3&ignore=x.mp3",
+    "title": "29 December 2017",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2017-12-22/format=VBR+MP3&ignore=x.mp3",
+    "title": "22 December 2017",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2017-12-15/format=VBR+MP3&ignore=x.mp3",
+    "title": "15 December 2017",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2017-12-08/format=VBR+MP3&ignore=x.mp3",
+    "title": "08 December 2017",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2017-12-01/format=VBR+MP3&ignore=x.mp3",
+    "title": "01 December 2017",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2017-11-24/format=VBR+MP3&ignore=x.mp3",
+    "title": "24 November 2017",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2017-11-17/format=VBR+MP3&ignore=x.mp3",
+    "title": "17 November 2017",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2017-11-10/format=VBR+MP3&ignore=x.mp3",
+    "title": "10 November 2017",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2017-11-03/format=VBR+MP3&ignore=x.mp3",
+    "title": "03 November 2017",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2017-10-31/format=VBR+MP3&ignore=x.mp3",
+    "title": "31 October 2017",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2017-10-27/format=VBR+MP3&ignore=x.mp3",
+    "title": "27 October 2017",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2017-10-20/format=VBR+MP3&ignore=x.mp3",
+    "title": "20 October 2017",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2017-10-13/format=VBR+MP3&ignore=x.mp3",
+    "title": "13 October 2017",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2017-10-06/format=VBR+MP3&ignore=x.mp3",
+    "title": "06 October 2017",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2018-09-28/format=VBR+MP3&ignore=x.mp3",
+    "title": "28 September 2018",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2018-09-21/format=VBR+MP3&ignore=x.mp3",
+    "title": "21 September 2018",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2018-09-14/format=VBR+MP3&ignore=x.mp3",
+    "title": "14 September 2018",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2018-09-07/format=VBR+MP3&ignore=x.mp3",
+    "title": "07 September 2018",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2018-08-31/format=VBR+MP3&ignore=x.mp3",
+    "title": "31 August 2018",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2018-08-24/format=VBR+MP3&ignore=x.mp3",
+    "title": "24 August 2018",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2018-08-21/format=VBR+MP3&ignore=x.mp3",
+    "title": "21 August 2018",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2018-08-17/format=VBR+MP3&ignore=x.mp3",
+    "title": "17 August 2018",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2018-08-10/format=VBR+MP3&ignore=x.mp3",
+    "title": "10 August 2018",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2018-06-22/format=VBR+MP3&ignore=x.mp3",
+    "title": "22 June 2018",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2018-08-03/format=VBR+MP3&ignore=x.mp3",
+    "title": "03 August 2018",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2018-07-27/format=VBR+MP3&ignore=x.mp3",
+    "title": "27 July 2018",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2018-07-20/format=VBR+MP3&ignore=x.mp3",
+    "title": "20 July 2018",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2018-07-13/format=VBR+MP3&ignore=x.mp3",
+    "title": "13 July 2018",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2018-07-06/format=VBR+MP3&ignore=x.mp3",
+    "title": "06 July 2018",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2018-06-29/format=VBR+MP3&ignore=x.mp3",
+    "title": "29 June 2018",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2018-06-15/format=VBR+MP3&ignore=x.mp3",
+    "title": "15 June 2018",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2018-06-08/format=VBR+MP3&ignore=x.mp3",
+    "title": "08 June 2018",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2018-06-01/format=VBR+MP3&ignore=x.mp3",
+    "title": "01 June 2018",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2018-05-25/format=VBR+MP3&ignore=x.mp3",
+    "title": "25 May 2018",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2018-05-18/format=VBR+MP3&ignore=x.mp3",
+    "title": "18 May 2018",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2018-05-11/format=VBR+MP3&ignore=x.mp3",
+    "title": "11 May 2018",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2018-05-04/format=VBR+MP3&ignore=x.mp3",
+    "title": "04 May 2018",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2018-04-27/format=VBR+MP3&ignore=x.mp3",
+    "title": "27 April 2018",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2018-04-20/format=VBR+MP3&ignore=x.mp3",
+    "title": "20 April 2018",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2018-04-13/format=VBR+MP3&ignore=x.mp3",
+    "title": "13 April 2018",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2018-04-06/format=VBR+MP3&ignore=x.mp3",
+    "title": "06 April 2018",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2018-03-30/format=VBR+MP3&ignore=x.mp3",
+    "title": "30 March 2018",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2018-03-23/format=VBR+MP3&ignore=x.mp3",
+    "title": "23 March 2018",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2018-03-16/format=VBR+MP3&ignore=x.mp3",
+    "title": "16 March 2018",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2018-03-09/format=VBR+MP3&ignore=x.mp3",
+    "title": "09 March 2018",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2018-03-02/format=VBR+MP3&ignore=x.mp3",
+    "title": "02 March 2018",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2018-02-23/format=VBR+MP3&ignore=x.mp3",
+    "title": "23 February 2018",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2018-02-16/format=VBR+MP3&ignore=x.mp3",
+    "title": "16 February 2018",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2018-02-09/format=VBR+MP3&ignore=x.mp3",
+    "title": "09 February 2018",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2018-02-02/format=VBR+MP3&ignore=x.mp3",
+    "title": "02 February 2018",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2018-01-26/format=VBR+MP3&ignore=x.mp3",
+    "title": "26 January 2018",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2018-01-19/format=VBR+MP3&ignore=x.mp3",
+    "title": "19 January 2018",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2018-01-12/format=VBR+MP3&ignore=x.mp3",
+    "title": "12 January 2018",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2018-01-05/format=VBR+MP3&ignore=x.mp3",
+    "title": "05 January 2018",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2018-12-28/format=VBR+MP3&ignore=x.mp3",
+    "title": "28 December 2018",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2018-12-21/format=VBR+MP3&ignore=x.mp3",
+    "title": "21 December 2018",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2018-12-14/format=VBR+MP3&ignore=x.mp3",
+    "title": "14 December 2018",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2018-12-07/format=VBR+MP3&ignore=x.mp3",
+    "title": "07 December 2018",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2018-11-30/format=VBR+MP3&ignore=x.mp3",
+    "title": "30 November 2018",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2018-11-23/format=VBR+MP3&ignore=x.mp3",
+    "title": "23 November 2018",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2018-11-16/format=VBR+MP3&ignore=x.mp3",
+    "title": "16 November 2018",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2018-11-09/format=VBR+MP3&ignore=x.mp3",
+    "title": "09 November 2018",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2018-11-02/format=VBR+MP3&ignore=x.mp3",
+    "title": "02 November 2018",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2018-10-31/format=VBR+MP3&ignore=x.mp3",
+    "title": "31 October 2018",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2018-10-26/format=VBR+MP3&ignore=x.mp3",
+    "title": "26 October 2018",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2018-10-19/format=VBR+MP3&ignore=x.mp3",
+    "title": "19 October 2018",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2018-10-12/format=VBR+MP3&ignore=x.mp3",
+    "title": "12 October 2018",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2018-10-05/format=VBR+MP3&ignore=x.mp3",
+    "title": "05 October 2018",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2019-09-27/format=VBR+MP3&ignore=x.mp3",
+    "title": "27 September 2019",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2019-09-20/format=VBR+MP3&ignore=x.mp3",
+    "title": "20 September 2019",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2019-09-13/format=VBR+MP3&ignore=x.mp3",
+    "title": "13 September 2019",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2019-09-06/format=VBR+MP3&ignore=x.mp3",
+    "title": "06 September 2019",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2019-08-30/format=VBR+MP3&ignore=x.mp3",
+    "title": "30 August 2019",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2019-08-23/format=VBR+MP3&ignore=x.mp3",
+    "title": "23 August 2019",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2019-08-16/format=VBR+MP3&ignore=x.mp3",
+    "title": "16 August 2019",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2019-08-09/format=VBR+MP3&ignore=x.mp3",
+    "title": "09 August 2019",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2019-08-02/format=VBR+MP3&ignore=x.mp3",
+    "title": "02 August 2019",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2019-07-26/format=VBR+MP3&ignore=x.mp3",
+    "title": "26 July 2019",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2019-07-19/format=VBR+MP3&ignore=x.mp3",
+    "title": "19 July 2019",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2019-07-12/format=VBR+MP3&ignore=x.mp3",
+    "title": "12 July 2019",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2019-07-05/format=VBR+MP3&ignore=x.mp3",
+    "title": "05 July 2019",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2019-06-28/format=VBR+MP3&ignore=x.mp3",
+    "title": "28 June 2019",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2019-06-21/format=VBR+MP3&ignore=x.mp3",
+    "title": "21 June 2019",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2019-06-14/format=VBR+MP3&ignore=x.mp3",
+    "title": "14 June 2019",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2019-05-31/format=VBR+MP3&ignore=x.mp3",
+    "title": "31 May 2019",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2019-05-24/format=VBR+MP3&ignore=x.mp3",
+    "title": "24 May 2019",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2019-05-17/format=VBR+MP3&ignore=x.mp3",
+    "title": "17 May 2019",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2019-05-10/format=VBR+MP3&ignore=x.mp3",
+    "title": "10 May 2019",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2019-05-03/format=VBR+MP3&ignore=x.mp3",
+    "title": "03 May 2019",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2019-04-26/format=VBR+MP3&ignore=x.mp3",
+    "title": "26 April 2019",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2019-04-19/format=VBR+MP3&ignore=x.mp3",
+    "title": "19 April 2019",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2019-04-12/format=VBR+MP3&ignore=x.mp3",
+    "title": "12 April 2019",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2019-04-05/format=VBR+MP3&ignore=x.mp3",
+    "title": "05 April 2019",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2019-03-29/format=VBR+MP3&ignore=x.mp3",
+    "title": "29 March 2019",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2019-03-22/format=VBR+MP3&ignore=x.mp3",
+    "title": "22 March 2019",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2019-03-15/format=VBR+MP3&ignore=x.mp3",
+    "title": "15 March 2019",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2019-03-08/format=VBR+MP3&ignore=x.mp3",
+    "title": "08 March 2019",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2019-03-01/format=VBR+MP3&ignore=x.mp3",
+    "title": "01 March 2019",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2019-02-22/format=VBR+MP3&ignore=x.mp3",
+    "title": "22 February 2019",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2019-02-15/format=VBR+MP3&ignore=x.mp3",
+    "title": "15 February 2019",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2019-02-08/format=VBR+MP3&ignore=x.mp3",
+    "title": "08 February 2019",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2019-02-01/format=VBR+MP3&ignore=x.mp3",
+    "title": "01 February 2019",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2019-01-25/format=VBR+MP3&ignore=x.mp3",
+    "title": "25 January 2019",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2019-01-18/format=VBR+MP3&ignore=x.mp3",
+    "title": "18 January 2019",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2019-01-11/format=VBR+MP3&ignore=x.mp3",
+    "title": "11 January 2019",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2019-01-04/format=VBR+MP3&ignore=x.mp3",
+    "title": "04 January 2019",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2019-12-13/format=VBR+MP3&ignore=x.mp3",
+    "title": "13 December 2019",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2019-12-06/format=VBR+MP3&ignore=x.mp3",
+    "title": "06 December 2019",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2019-11-29/format=VBR+MP3&ignore=x.mp3",
+    "title": "29 November 2019",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2019-11-22/format=VBR+MP3&ignore=x.mp3",
+    "title": "22 November 2019",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2019-11-15/format=VBR+MP3&ignore=x.mp3",
+    "title": "15 November 2019",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2019-11-08/format=VBR+MP3&ignore=x.mp3",
+    "title": "08 November 2019",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2019-10-25/format=VBR+MP3&ignore=x.mp3",
+    "title": "25 October 2019",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2019-10-18/format=VBR+MP3&ignore=x.mp3",
+    "title": "18 October 2019",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2019-10-11/format=VBR+MP3&ignore=x.mp3",
+    "title": "11 October 2019",
+    "artist": "Bhoot FM"
+   },
+   {
+    "stream": "https://archive.org/download/bhoot-fm-2019-10-04/format=VBR+MP3&ignore=x.mp3",
+    "title": "04 October 2019",
+    "artist": "Bhoot FM"
+   }
+  ]
+ },
+ {
+  "id": "music",
+  "name": "Music",
+  "credit": "",
+  "songs": [
+   {
+    "file": "music/1-bhalobasbo-basbo-re.mp3",
+    "title": "Bhalobasbo Basbo Re",
+    "artist": "Habib"
+   },
+   {
+    "file": "music/2-maya.mp3",
+    "title": "Maya",
+    "artist": "Habib feat. Helal"
+   },
+   {
+    "file": "music/3-chaina-meye.mp3",
+    "title": "Chaina Meye",
+    "artist": "Hridoy Khan"
+   },
+   {
+    "file": "music/4-taray-taray.mp3",
+    "title": "Taray Taray",
+    "artist": "James"
+   },
+   {
+    "file": "music/5-akashe-batase.mp3",
+    "title": "Akashe Batase",
+    "artist": "Kavita Krishnamurthy, Sadhana Sargam"
+   },
+   {
+    "file": "music/6-o-priya-tumi-kothay.mp3",
+    "title": "O Priya Tumi Kothay",
+    "artist": ""
+   },
+   {
+    "file": "music/7-alo.mp3",
+    "title": "Alo",
+    "artist": "Tahsan"
+   }
+  ]
+ }
+]

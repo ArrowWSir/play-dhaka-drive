@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head><script>(()=>{function targetPath(pathname, isPhonePage) {
+  let path = pathname.replace(/^\/+/, '/').replace(/index\.html$/i, ''); // "//host/..." would lead to another site
+  if (!path.endsWith('/')) path += '/';
+  const isBelow = /\/phone\/$/i.test(path);
+  if (isPhonePage) return isBelow ? path.slice(0, -'phone/'.length) : null;
+  return isBelow ? null : `${path}phone/`;
+};const to=targetPath(location.pathname,true);if(to&&!matchMedia('(hover: none) and (pointer: coarse)').matches){stop();location.replace(to+location.search+location.hash)}})()</script>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="theme-color" content="#140d12" />
+    <title>Dhaka Drive</title>
+    <meta name="claude:search" content="A free-roam 3D driving game set in a real street map of Dhaka, Keraniganj and Mawa. Pick a car, choose a paint colour and drive with keyboard or gamepad past Hatirjheel, Gulshan, Sangsad Bhaban, the Dhaka-Mawa Expressway and the Padma Bridge, with traffic, drifting, nitro, rain and changing time of day. Open world, no races, sunset and neon look; an open-world car game." />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Dhaka Drive" />
+    <meta property="og:description" content="Drive freely through the real streets of Dhaka, in your browser." />
+    <meta property="og:url" content="https://arrowwsir.github.io/play-dhaka-drive/" />
+    <meta property="og:image" content="https://arrowwsir.github.io/play-dhaka-drive/share.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='15' fill='%23e6005c'/><path d='M7 21l4-9h10l4 9z' fill='%23ffb000'/></svg>" />
+    <script type="module" crossorigin src="./assets/index-DJY71zG2.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-F35OsD_e.css">
+    <link rel="preload" as="fetch" crossorigin href="./map/city.json">
+    <link rel="preload" as="fetch" crossorigin href="./map/buildings.bin.json">
+    <link rel="preload" as="fetch" crossorigin href="./map/ground.bin.json">
+  </head>
+  <body>
+    <canvas id="view" aria-label="Dhaka Drive game view"></canvas>
+    <div id="ui"></div>
+  </body>
+</html>
